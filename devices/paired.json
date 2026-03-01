@@ -1,0 +1,81 @@
+{
+  "137a2b9a9e6f206757e8d9483a555f14da4e8cfc5d91dc83052a4fc9ee279539": {
+    "deviceId": "137a2b9a9e6f206757e8d9483a555f14da4e8cfc5d91dc83052a4fc9ee279539",
+    "publicKey": "NvVqsoEDsbYJug2uJGnSnnma4IOf_mAIEGiZS3u28qg",
+    "platform": "Win32",
+    "clientId": "openclaw-control-ui",
+    "clientMode": "webchat",
+    "role": "operator",
+    "roles": [
+      "operator"
+    ],
+    "scopes": [
+      "operator.admin",
+      "operator.approvals",
+      "operator.pairing"
+    ],
+    "approvedScopes": [
+      "operator.admin",
+      "operator.approvals",
+      "operator.pairing"
+    ],
+    "tokens": {
+      "operator": {
+        "token": "kMzdlnQ8j_5Sce5rdPKpphzov-s_JqCH4WXMYleXq-w",
+        "role": "operator",
+        "scopes": [
+          "operator.admin",
+          "operator.approvals",
+          "operator.pairing"
+        ],
+        "createdAtMs": 1772161380761,
+        "lastUsedAtMs": 1772348332393
+      }
+    },
+    "createdAtMs": 1772161380760,
+    "approvedAtMs": 1772161380760
+  },
+  "467bd3753af3813e2ef1f8cf08b27d078dd50bc23cc8b4523965741d34184434": {
+    "deviceId": "467bd3753af3813e2ef1f8cf08b27d078dd50bc23cc8b4523965741d34184434",
+    "publicKey": "SnsocmDUtH9LXuJidV4XvzIg8RbH_z6JZrWtQXU5QNk",
+    "platform": "linux",
+    "clientId": "gateway-client",
+    "clientMode": "backend",
+    "role": "operator",
+    "roles": [
+      "operator"
+    ],
+    "scopes": [
+      "operator.read",
+      "operator.admin",
+      "operator.write",
+      "operator.approvals",
+      "operator.pairing"
+    ],
+    "approvedScopes": [
+      "operator.read",
+      "operator.admin",
+      "operator.write",
+      "operator.approvals",
+      "operator.pairing"
+    ],
+    "tokens": {
+      "operator": {
+        "token": "d6Y7QXQRFF9o-RbctE-jIudgR0BnqoVH3bgE9G0oinU",
+        "role": "operator",
+        "scopes": [
+          "operator.admin",
+          "operator.approvals",
+          "operator.pairing",
+          "operator.read",
+          "operator.write"
+        ],
+        "createdAtMs": 1772161421263,
+        "rotatedAtMs": 1772161624763
+      }
+    },
+    "createdAtMs": 1772161421263,
+    "approvedAtMs": 1772161624763,
+    "displayName": "agent"
+  }
+}
